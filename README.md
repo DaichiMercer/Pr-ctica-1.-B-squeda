@@ -2,7 +2,7 @@
 
 Análisis y Diseño de Algoritmos · Java y Python
 
-Se ejecutaron cuatro búsquedas sobre cinco tamaños. Para 10 millones de elementos, la binaria necesitó 24 sondeos y la consulta tardó 0.0007 ms en Java y 0.0041 ms en Python. Antes de consultar se invirtieron 818.312 ms y 4073.334 ms, respectivamente, en ordenar. Esta diferencia importa cuando se decide si conviene ordenar para una sola consulta o para muchas.
+Se ejecutaron cuatro búsquedas sobre cinco tamaños. Para 10 millones de elementos, la binaria necesitó 24 sondeos y la consulta tardó 0.0007 ms en Java y 0.0041 ms en Python. Antes de consultar se invirtieron 818.312 ms y 4073.334 ms, respectivamente, en ordenar. 
 
 ## Datos y elección del peor caso
 
