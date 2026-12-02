@@ -54,7 +54,7 @@ Con 10 millones de elementos, la búsqueda secuencial en Java tomó 4.17 ms y la
 
 En Python, la interpolación tardó 2530.95 ms en ese dataset. Aunque parte de un arreglo ordenado, el valor extremo hizo que avanzara un candidato por iteración. La binaria conservó su profundidad logarítmica porque elige la posición central mediante índices. Si las consultas se repiten, el costo inicial de ordenar se reparte entre todas ellas.
 
-## Reproducir la práctica
+## Instrucciones
 
 Desde la carpeta del repositorio, con Python 3 y un JDK instalado:
 
@@ -64,4 +64,4 @@ javac Busquedas.java
 java -Xmx1g Busquedas
 ```
 
-Ambos programas imprimen CSV y comprueban los índices obtenidos. Para ejecutar solo algunos tamaños, por ejemplo, usa `python busquedas.py 1000 10000` o `java Busquedas 1000 10000`. Los datasets completos se regeneran en cada ejecución a partir de la semilla. Las mediciones originales se incluyen en [resultados.csv](resultados.csv).
+Ambos programas imprimen CSV y comprueban los índices obtenidos. Para ejecutar solo algunos tamaños, usar `python busquedas.py 1000 10000` o `java Busquedas 1000 10000`. Los datasets completos se regeneran en cada ejecución a partir de la semilla. Las mediciones originales se incluyen en [resultados.csv](resultados.csv).
